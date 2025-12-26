@@ -1,0 +1,86 @@
+* {
+    font-family: Karla;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0B2434;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+div#root {
+    height: 100%;
+    width: 100%;
+    max-height: 500px;
+    max-width: 500px;
+}
+
+main {
+    background-color: #F5F5F5;
+    height: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.title{
+  font-weight: 700;
+}
+
+.instructions{
+  margin-left: 20px;
+  font-weight: 400;
+  margin-top: 0px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dice-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.dice{
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+  background-color: white;
+  border-color: rgba(0, 0, 0, 0.15);
+  box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.15);
+  height: 40px;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(43, 40, 58, 1);
+  font-weight: 700;
+  font-size: 20.59px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  cursor: pointer;
+}
+.dice.held{
+  background-color: rgba(89, 227, 145, 1);
+}
+.re-roll{
+  margin-top: 30px;
+  background-color: rgba(80, 53, 255, 1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 30px;
+  font-weight: 700;
+  font-size: 17px;
+
+}
